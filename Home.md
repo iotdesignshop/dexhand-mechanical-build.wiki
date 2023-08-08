@@ -13,5 +13,5 @@ This Wiki is not, by any means, a fully comprehensive step-by-step guide to buil
 Here are the links to pages for the major areas of assembly:
 
 [[Mechanical ‐ 3D Printing, BOM, and Assembling the Hand|Mechanical ‐ 3D Printing, BOM, and Assembling the Hand]]
-
+[[Electronics ‐ Boards, Arduino, and Connectors|Electronics ‐ Boards, Arduino, and Connectors]]
 
