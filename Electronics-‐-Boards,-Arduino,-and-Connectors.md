@@ -18,8 +18,17 @@ Here are the components used in assembling the board and where you can obtain th
 - Male 0.1in Pitch Headers - [Available from Adafruit](https://www.adafruit.com/product/3009)
 - Connector Wiring - Any small wire should do the trick, consider a slightly heavier gauge for the power wires (20 gauge as a ballpark)
 
+## Build Overview
+
+![IMG_6803](https://github.com/iotdesignshop/dexhand-mechanical-build/assets/2821763/786f14d1-a465-41b1-93b4-1d1e5c7db99b)
+
+The basic gist of what we're trying to do is pretty straight forward. Each servo has 3 pins - +5v, GND, and Signal (PWM control to set the angle). We use our protoboard to create a 5V rail and a GND rail, and then link each of the GPIO pins from the micro to the Signal Wire of the servo. 
+
+The protoboard we selected is just large enough to fit all of this with the Arduino Nano RP2040 Connect board in one tight package. Once mounted inside the arm, you can plug your servo leads in and have everything connected in a tidy way.
+
+The image above shows what the board looks like when it's finished, and shows how the servo plugs in to the board. It's pretty straight forward and easy to build. Full details follow below.
+
 
 
 (TBD)
-* BOM Links for Arduino and Adafruit Parts Used
 * Assembling the Board
