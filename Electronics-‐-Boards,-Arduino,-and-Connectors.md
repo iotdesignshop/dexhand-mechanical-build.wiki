@@ -35,7 +35,7 @@ The image above shows what the board looks like when it's finished, and shows ho
 
 Take the male headers provided with the Arduino Nano and use them as a template to cut matching female headers. 
 
-<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-1.jpeg" width="50%" style="border:5px solid #000000; padding:3px; margin:5px"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-2.jpg" width="50%"/>
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-1.jpeg" width="50%"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-2.jpg" width="50%"/>
 
 
 Fit everything together temporarily and align to the breadboard. You'll end up with 3 vertical holes on one side, and 4 on the other if you use the specified breadboard. This is ok - just how it works out.
@@ -47,5 +47,22 @@ Then flip the board over and solder the pins down on the bottom of the breadboar
 This is the finished step.
 
 <img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-5.jpg" width="50%"/>
+
+
+### Install Male Headers for Servo Connection
+
+The goal of this step is to solder on rows of male headers for our servos to plug onto as pictured below. The servo wiring is YELLOW = PWM Signal, RED = +5V, BLACK = Ground.
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders4.jpg" width="66%"/>
+
+Start by cutting 6 rows of male headers to length to match the pins of the Arduino Nano. You may find it helpful to hold them in place using some spare female header strips to keep things lined up, and to hold them in place when you flip the board over to solder.
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders1.jpg" width="50%"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders2.jpg" width="50%"/>
+
+Solder the headers into place, bridging the top pin of each header to the corresponding pin on the female headers from the previous step. This bridges the pins from the Arduino with the top row of header pins. These pins will be used to control the servos with PWM. 
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders3.jpg" width="66%"/>
+
+
+
 
 
