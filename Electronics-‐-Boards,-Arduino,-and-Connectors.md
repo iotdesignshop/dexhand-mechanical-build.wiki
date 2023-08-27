@@ -82,6 +82,21 @@ The Arduino Nano has GND pins on either side of the board, so we connect those t
 
 <img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/gnd-1.jpg" width="50%"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/gnd-2.jpg" width="50%"/>
 
+### External Power and GND Connections
+
+To keep things simple, we run a +5V power wire (using white and red in this photo) to each of the +5V rails on the board (middle row of pins). GND can be connected to either rail as they are bridged via the Arduino board pins.
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/extpower.jpg" width="66%"/>
+
+### Verification - Tone it Out
+
+Using the continuity tone function on your Digital Multimeter, check connection between all the Arduino Pins and the top row of servo pins, the +5V rail, and the GND rail. Also check for any shorts. 
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/tone.jpg" width="66%"/>
 
 
+### All Done
 
+If you're using the IOT Design Shop modified forearm STL file, there will be a set of integrated standoffs for mounting the board in your DexHand. 
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/alldone.jpg"/>
