@@ -1,7 +1,5 @@
 # DexHand Electronics Build
 
-# Overview
-
 This page describes the process for hand-building a servo control board based on the Arduino Nano RP2040 Connect Board. When completed, the board nicely fits inside the forearm of the DexHand and has enough plugs and PWM channels for all 18 servos in the DexHand.
 
 ![The Assembled Board in Position](https://github.com/iotdesignshop/dexhand-mechanical-build/assets/2821763/c1e74d79-2a47-4df9-bd03-86c806bfa4f2)
