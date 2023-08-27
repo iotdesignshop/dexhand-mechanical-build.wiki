@@ -29,6 +29,10 @@ The protoboard we selected is just large enough to fit all of this with the Ardu
 The image above shows what the board looks like when it's finished, and shows how the servo plugs in to the board. It's pretty straight forward and easy to build. Full details follow below.
 
 
+## Build Steps
 
-(TBD)
-* Assembling the Board
+### Cut Headers to Size
+
+Take the male headers provided with the Arduino Nano and use them as a template to cut matching female headers. 
+
+![IMG_6745 width="100px"](https://github.com/iotdesignshop/dexhand-mechanical-build/assets/2821763/4153eb69-738c-4013-90b1-d67cd8ec4584)
