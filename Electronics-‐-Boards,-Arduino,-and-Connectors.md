@@ -35,19 +35,17 @@ The image above shows what the board looks like when it's finished, and shows ho
 
 Take the male headers provided with the Arduino Nano and use them as a template to cut matching female headers. 
 
-<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-1.jpg" width="50%"/>
-<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-2.jpg" width="50%"/>
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-1.jpeg" width="50%" style="border:5px solid #000000; padding:3px; margin:5px"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-2.jpg" width="50%"/>
 
 
-Solder the male headers to the Arduino board, press on the female headers, and align to the breadboard. You'll end up with 3 vertical holes on one side, and 4 on the other if you use the specified breadboard. This is ok - just how it works out.
+Fit everything together temporarily and align to the breadboard. You'll end up with 3 vertical holes on one side, and 4 on the other if you use the specified breadboard. This is ok - just how it works out.
 
 Then flip the board over and solder the pins down on the bottom of the breadboard
 
-<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-3.jpeg" width="50%"/>
-<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-4.jpeg" width="50%"/>
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-3.jpg" width="50%"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-4.jpg" width="50%"/>
 
-This is the finished product.
+This is the finished step.
 
-<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-5.jpeg" width="50%"/>
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/headers-5.jpg" width="50%"/>
 
 
