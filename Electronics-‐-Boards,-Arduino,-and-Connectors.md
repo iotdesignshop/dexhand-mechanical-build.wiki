@@ -56,12 +56,31 @@ The goal of this step is to solder on rows of male headers for our servos to plu
 <img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders4.jpg" width="66%"/>
 
 Start by cutting 6 rows of male headers to length to match the pins of the Arduino Nano. You may find it helpful to hold them in place using some spare female header strips to keep things lined up, and to hold them in place when you flip the board over to solder.
+
 <img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders1.jpg" width="50%"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders2.jpg" width="50%"/>
 
 Solder the headers into place, bridging the top pin of each header to the corresponding pin on the female headers from the previous step. This bridges the pins from the Arduino with the top row of header pins. These pins will be used to control the servos with PWM. 
 
 <img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/mheaders3.jpg" width="66%"/>
 
+
+### Create +5V and GND Rails
+
+This is optional, but we chose to pull out the pins from the GND and VIN pins on the Arduino from the points where it might be easy to accidentally short out the board when plugging and unplugging things. 
+
+To do this, pull the +5V pins (middle row) from the headers with GND pins on the Arduino, and pull the GND pin (bottom row) from the VIN pin row. 
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/rails-1.jpg" width="66%"/>
+
+Following that, solder all of the remaining individual pins down, and then use solder to bridge the rows to form the rails.
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/rails-2.jpg" width="50%"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/rails-3.jpg" width="50%"/>
+
+### Connect GND Pins
+
+The Arduino Nano has GND pins on either side of the board, so we connect those to our rails to create our GND. These pins can be identified by the white block silkscreen on the top of the Arduino board. Solder jumper wires between the corresponding pins and the GND rail (lower rail) on each side of the board.
+
+<img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/gnd-1.jpg" width="50%"/><img src="https://github.com/iotdesignshop/dexhand-mechanical-build/blob/main/docs/images/electronics/gnd-2.jpg" width="50%"/>
 
 
 
