@@ -3,6 +3,12 @@
 
 ## Video Links
 
+- [Part 1: Finger overview - Assembly footage of V1.0 DexHand](https://youtu.be/JvlhIveY-EY?si=cJRUyB7r2yFeVhNg) 
+- [Part 2: Finger assembly - Assembly footage of V1.0 DexHand](https://youtu.be/91cv5yGMOBM?si=tksS6cVDz7beKh-M)
+- [Part 3: Knuckle and palm prep - Assembly footage of V1.0 DexHand](https://youtu.be/yzBozA9pyIM?si=Q1u5fgyLM4t6ckgO)
+
+- [Overview of wiring and electronics for the V1 DexHand](https://youtu.be/OhX9k5A9ods?si=RYRyHnAl_rwlRRka) - **Note that this is the original electronics assembly for the hand using Arduino Mega.** The IoT Design Shop version of the hand and firmware use the Arduino Nano RP2040 Connect [as described here](https://github.com/iotdesignshop/dexhand-mechanical-build/wiki/Electronics-%E2%80%90-Boards%2C-Arduino%2C-and-Connectors)
+
 - [How to Assemble DexHand Fingers](https://youtu.be/-RjcpThNmqQ) - This is a livestream from Rob Knight on how to assemble the ligaments and tendons inside a DexHand Finger
 - [How to Assemble DexHand Wrist Joint](https://youtu.be/hpF0jj2MpU8) - This is another livestream from Rob Knight on how to assemble the wrist components for a DexHand
 - [How to Tension a DexHand Finger](https://youtu.be/H5sKjRveXYE) - Video on technique for tensioning finger ligaments
