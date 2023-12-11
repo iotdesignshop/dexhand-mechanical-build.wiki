@@ -1,11 +1,19 @@
 # DexHand Mechanical Assembly Page
 
+## Photo Archive
+
+This is a big drop of images that were taken during an IoT Design Shop build of the hand. It may prove useful to understand some of the tendon routing and other subtleties during a build:
+
+[Dropbox Folder With Photo Archives](https://www.dropbox.com/scl/fo/zb6pf7mra6nbagqe68wef/h?rlkey=bha1qyus2v4tvzftp8w1zkk4q&dl=0)
 
 ## Video Links
 
 - [Part 1: Finger overview - Assembly footage of V1.0 DexHand](https://youtu.be/JvlhIveY-EY?si=cJRUyB7r2yFeVhNg) 
 - [Part 2: Finger assembly - Assembly footage of V1.0 DexHand](https://youtu.be/91cv5yGMOBM?si=tksS6cVDz7beKh-M)
 - [Part 3: Knuckle and palm prep - Assembly footage of V1.0 DexHand](https://youtu.be/yzBozA9pyIM?si=Q1u5fgyLM4t6ckgO)
+- [Part 4: Part 4: Knuckle and palm prep - Assembly footage of V1.0 DexHand](https://youtu.be/yzBozA9pyIM?si=gtnXQevlKQCTHhqv)
+- [Part 5: Long Tendons and Knuckles - Assembly footage of V1.0 DexHand](https://youtu.be/ELpG5i6V4cY?si=3cUlqVbYeTriNpLW)
+- [Part 6: Installation of palm servos - Assembly footage of V1.0 DexHand](https://youtu.be/kIsqmOxSuTc?si=CfNPF3cVZTS4VFPr)
 
 - [Overview of wiring and electronics for the V1 DexHand](https://youtu.be/OhX9k5A9ods?si=RYRyHnAl_rwlRRka) - **Note that this is the original electronics assembly for the hand using Arduino Mega.** The IoT Design Shop version of the hand and firmware use the Arduino Nano RP2040 Connect [as described here](https://github.com/iotdesignshop/dexhand-mechanical-build/wiki/Electronics-%E2%80%90-Boards%2C-Arduino%2C-and-Connectors)
 
