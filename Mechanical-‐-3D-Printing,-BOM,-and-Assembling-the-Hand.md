@@ -6,6 +6,8 @@ This is a big drop of images that were taken during an IoT Design Shop build of 
 
 [Dropbox Folder With Photo Archives](https://www.dropbox.com/scl/fo/zb6pf7mra6nbagqe68wef/h?rlkey=bha1qyus2v4tvzftp8w1zkk4q&dl=0)
 
+**Note: This build uses some modified geometry available from the IoT Design Shop build project** - [you can get the STL files here](https://github.com/iotdesignshop/dexhand-mechanical-build/tree/main/printable-files).
+
 ## Video Links
 
 - [Part 1: Finger overview - Assembly footage of V1.0 DexHand](https://youtu.be/JvlhIveY-EY?si=cJRUyB7r2yFeVhNg) 
